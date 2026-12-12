@@ -18,7 +18,7 @@
 
 - 📊 I analyze data to find insights that help teams make better decisions.
 - 🤖 I build automations and AI-powered workflows that save time.
-- 🌱 Currently learning: **[add what you're learning]**
+- 🌱 Currently learning: **AI prompting, mathematics, and programming**
 - 📍 Based in Colombia 🇨🇴
 - 💬 Ask me about: data analysis, dashboards, automation, AI tools
 
