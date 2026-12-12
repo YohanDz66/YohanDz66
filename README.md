@@ -46,13 +46,11 @@
 | Project | Description | Tech |
 |---|---|---|
 
+- On it
 
 ## 📈 GitHub Stats
 
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&hide_border=true)
+- On it 
 
 </div>
 
